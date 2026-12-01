@@ -63,7 +63,10 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.
 - **Ask the chairman a follow-up.** Turn on **Continue with chairman after the council** in **Settings** to keep discussing the synthesis in that chat.
 - **Control slow requests.** Watch individual attempts, exclude a participant or select **Stop council**. A run can keep working while you switch chats and start a council in another chat. Restarting the backend interrupts active runs.
 - **Check reported usage.** The app shows tokens and available costs per stage and across the council. It flags missing cost data and excludes the separate title request. [Run controls and follow-ups](docs/usage.md#runs-and-follow-ups)
-- **Return to earlier work.** Search locally saved chat titles and messages, rename or delete chats, and choose **EN** or **RU** under **Interface language** in **Settings**. You can also toggle tooltips and the completion sound.
+- **Return to earlier work.** Search locally saved chat titles and messages, rename chats, or delete them.
+- **Choose the interface language.** In **Settings → Interface language**, select **EN** or **RU** to use the app in English or Russian.
+- **Show or hide tooltips.** In **Settings**, use **Tips on** / **Tips off** to see what controls do or hide the hints when you no longer need them.
+- **Hear when the council finishes.** In **Settings**, toggle **Play a sound when the council finishes** to get an audible cue or keep the app quiet.
 
 ## 📖 Use cases
 
