@@ -22,7 +22,7 @@ Messages and drafts have a 240,000-character limit. The composer warns when an e
 
 ## Where data goes
 
-The backend sends requests to the selected providers. API keys are kept in the local `.env` file and key values stay on the backend after you save them. Chats are saved as JSON under `data/conversations/`. Saved files can contain the full text and original attachment contents so the chairman can replay the context later.
+The backend sends council requests to the selected providers. When an OpenRouter key is set, the backend also sends the first question through OpenRouter to generate the chat title, including for Gemini-only councils. It sends the question as text without attachments. For PDFs sent through OpenRouter, the app requests its file parser with the Cloudflare AI engine. API keys are kept in the local `.env` file and key values stay on the backend after you save them. Chats are saved as JSON under `data/conversations/`. Saved files can contain the full text and original attachment contents so the chairman can replay the context later.
 
 Use the sidebar to search saved titles and messages, rename chats or delete them. Deleting a chat removes its local JSON file.
 

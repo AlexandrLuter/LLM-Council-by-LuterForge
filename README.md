@@ -4,11 +4,11 @@
 
 Ask one question when you want a second opinion. The council collects independent answers, asks the models to review them without author names, and gives the drafts and reviews to a chairman model. Open those same drafts and reviews to see which assumptions matter to the final answer.
 
-Start with a copy of the source and an OpenRouter or Google Gemini API key. Model requests go to the selected providers and may incur charges. Follow the [quick start](#quick-start) to run a council on your computer.
+Start with a copy of the source and an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
 
 ![A question branches into two drafts, which converge at peer review and lead to a final answer with a marked finding](assets/readme/council-hero.svg)
 
-**Demo with scripted model responses.** One draft leaves $110 for repairs, another favors a new bike for $340. The peer review finds the $100 cutoff the chairman uses.
+**Demo with scripted model responses.** A commuter is choosing between a $240 used bike and a $340 new one. One draft leaves $110 in the budget for repairs, but the review finds that $100 in repairs already makes the prices equal. If both bikes suit the route, the chairman recommends used for repairs under $100 and new otherwise.
 
 ![Dark English interface showing two draft tabs, a peer review and the final $100 repair threshold](assets/readme/bike-demo-en.gif)
 
@@ -22,7 +22,7 @@ Start with a copy of the source and an OpenRouter or Google Gemini API key. Mode
 
 ## 📥 Quick start
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.js](https://nodejs.org/en/download) 20.19+ on the 20.x line or 22.12+. The project pins Python 3.10 for uv. Get a key from [OpenRouter](https://openrouter.ai/keys) or [Google AI Studio](https://aistudio.google.com/apikey). Both key pages require sign-in.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.js](https://nodejs.org/en/download) 20.19+ on the 20.x line or 22.12+. The project pins Python 3.10 for uv. The steps were verified on Windows 11. Get a key from [OpenRouter](https://openrouter.ai/keys) or [Google AI Studio](https://aistudio.google.com/apikey). Both key pages require sign-in.
 
 1. Open a terminal in the source folder and install the locked dependencies.
 
@@ -84,7 +84,7 @@ Save “The report is delivered quickly” in a TXT file and attach it to the fi
 
 Use **Settings** to update a provider key for future requests, change the timeout or set the attempt limit. For example, set **Model timeout (seconds)** to **60** and select **Apply**. Subsequent requests use a 60-second limit per attempt. [Settings and run controls](docs/usage.md#runs-and-follow-ups)
 
-The web app is served by your computer. The backend sends prompts, attachments and relevant drafts, reviews or conversation context to selected providers. In peer review it replaces the model names with labels such as **Response A**. The contents of the answers and attachments are still sent. Chats, drafts, outputs and attachment contents are stored locally under `data/conversations/`. The backend keeps API keys in `.env`. [Data handling](docs/usage.md#where-data-goes)
+The web app is served by your computer. The backend sends prompts, attachments and relevant drafts, reviews or conversation context to selected providers. In peer review it replaces the model names with labels such as **Response A**. The contents of the answers and attachments are still sent. When an OpenRouter key is configured, the first question also goes to OpenRouter to generate the chat title, even when the council uses only direct Gemini. The title request contains only the text of the question. Chats, drafts, outputs and attachment contents are stored locally under `data/conversations/`. The backend keeps API keys in `.env`. [Data handling](docs/usage.md#where-data-goes)
 
 If the app cannot reach the backend or a model does not respond, see [troubleshooting](docs/usage.md#troubleshooting).
 
