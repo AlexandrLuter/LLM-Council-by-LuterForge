@@ -1,0 +1,97 @@
+**English** · [Русский](README.ru.md)
+
+# LLM Council · Compare AI answers and see what changes the conclusion
+
+Ask one question when you want a second opinion. The council collects independent answers, asks the models to review them without author names, and gives the drafts and reviews to a chairman model. Open those same drafts and reviews to see which assumptions matter to the final answer.
+
+Start with a copy of the source and an OpenRouter or Google Gemini API key. Model requests go to the selected providers and may incur charges. Follow the [quick start](#quick-start) to run a council on your computer.
+
+![A question branches into two drafts, which converge at peer review and lead to a final answer with a marked finding](assets/readme/council-hero.svg)
+
+**Demo with scripted model responses.** One draft leaves $110 for repairs, another favors a new bike for $340. The peer review finds the $100 cutoff the chairman uses.
+
+![Dark English interface showing two draft tabs, a peer review and the final $100 repair threshold](assets/readme/bike-demo-en.gif)
+
+[Still image of the final answer](assets/readme/bike-demo-en.png)
+
+![Two bike recommendations converge in a peer review that identifies the $100 break-even point](assets/readme/bike-flow-en.gif)
+
+[Static workflow](assets/readme/bike-flow-en.svg)
+
+<a name="quick-start"></a>
+
+## 📥 Quick start
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.js](https://nodejs.org/en/download) 20.19+ on the 20.x line or 22.12+. The project pins Python 3.10 for uv. Get a key from [OpenRouter](https://openrouter.ai/keys) or [Google AI Studio](https://aistudio.google.com/apikey). Both key pages require sign-in.
+
+1. Open a terminal in the source folder and install the locked dependencies.
+
+   ```sh
+   uv sync --locked
+   npm --prefix frontend ci
+   ```
+
+2. Copy [`.env.example`](.env.example) to `.env` in the same folder and set `OPENROUTER_API_KEY` or `GEMINI_API_KEY`. To mix providers, set both.
+3. Start the backend and frontend in two terminals from the project root. Keep both terminals open.
+
+   ```sh
+   uv run --locked python -m backend.main
+   ```
+
+   ```sh
+   npm --prefix frontend run dev
+   ```
+
+4. Open [http://127.0.0.1:5173/](http://127.0.0.1:5173/). Select **New conversation**, open **Council setup**, choose two available members and a chairman, and try the [commuter bike question](#compare-two-commuter-bikes). Read the synthesis, then open **Inspect model responses and peer review**.
+
+## ✨ Features
+
+### Choose the models and what they receive
+
+- **Build a council for each question.** In **Council setup**, pick members and a chairman from OpenRouter and direct Gemini. Search by model name or ID. A mixed council needs both keys.
+- **Ask the same model twice.** Set **Copies** to **2** for one model to get two independent responses and reviews. Each is a separate provider request.
+- **Set web access model by model.** Use **Web** for individual members and **Allow web research for chairman** for the synthesis. Where the provider supplies citations, the response can show source links.
+- **See rates before sending.** OpenRouter entries show published input and output rates when available. Gemini entries link to the provider's prices. [Model settings and rates](docs/usage.md#models-and-reviews)
+- **Include a source file.** Attach or drop a PDF, supported image or UTF-8 text file into the first message. The composer tracks the character limit and warns about estimated model context. [Formats and limits](docs/usage.md#attachments-and-message-size)
+
+### Inspect the result and manage runs
+
+- **Read the answers behind the synthesis.** Switch between the independent responses and inspect peer evaluations and the aggregate ranking when available. Chat history preserves the intermediate work and the synthesis.
+- **Read and reuse formatted output.** Lists, tables and code blocks render as Markdown across all three stages. **Copy** takes the source text of a response, raw review or final answer.
+- **Ask the chairman a follow-up.** Turn on **Continue with chairman after the council** in **Settings** to keep discussing the synthesis in that chat.
+- **Control slow requests.** Watch individual attempts, exclude a participant or select **Stop council**. A run can keep working while you switch chats and start a council in another chat. Restarting the backend interrupts active runs.
+- **Check reported usage.** The app shows tokens and available costs per stage and across the council. It flags missing cost data and excludes the separate title request. [Run controls and follow-ups](docs/usage.md#runs-and-follow-ups)
+- **Return to earlier work.** Search locally saved chat titles and messages, rename or delete chats, and choose **EN** or **RU** under **Interface language** in **Settings**. You can also toggle tooltips and the completion sound.
+
+## 📖 Use cases
+
+### Compare two commuter bikes
+
+Select two models in **Council setup**, choose a chairman and leave web research off. Send this question.
+
+> I cycle 8 km to work and have a hard $350 budget. A used bike costs $240 before repairs. A new one is $340 ready to ride. Which should I choose, and what would change your answer? Answer in English.
+
+Open **Inspect model responses and peer review** and switch between the two drafts. In the demo, one finds that a used bike leaves **$110** for repairs. The other favors a ready-to-ride bike for **$340**. The peer review points out that **$240 + $100 = $340**. If both bikes suit the same commute, the used bike is cheaper below **$100** in repairs. At **$100** it costs the same, and anything higher makes the new bike cheaper. Model answers vary. Check the calculation and ask for an actual repair estimate before deciding.
+
+### Turn a vague requirement into a test
+
+Save “The report is delivered quickly” in a TXT file and attach it to the first message. Ask which parts of the requirement a tester cannot verify. Compare what the answers say about the deadline, delivery channel and recipient. With chairman follow-ups enabled, ask it to turn those gaps into a test the team can agree on.
+
+## 🛠️ Configuration and help
+
+<details>
+<summary>Provider keys, run settings and data</summary>
+
+Use **Settings** to update a provider key for future requests, change the timeout or set the attempt limit. For example, set **Model timeout (seconds)** to **60** and select **Apply**. Subsequent requests use a 60-second limit per attempt. [Settings and run controls](docs/usage.md#runs-and-follow-ups)
+
+The web app is served by your computer. The backend sends prompts, attachments and relevant drafts, reviews or conversation context to selected providers. In peer review it replaces the model names with labels such as **Response A**. The contents of the answers and attachments are still sent. Chats, drafts, outputs and attachment contents are stored locally under `data/conversations/`. The backend keeps API keys in `.env`. [Data handling](docs/usage.md#where-data-goes)
+
+If the app cannot reach the backend or a model does not respond, see [troubleshooting](docs/usage.md#troubleshooting).
+
+</details>
+
+[Accessibility](ACCESSIBILITY.md)
+
+## Credits and licensing
+
+Based on [LLM Council by Andrej Karpathy](https://github.com/karpathy/llm-council). The original repository and this edition have no license file. The maintainer reports that the original author granted permission to upload the derivative within an agreed scope. A general redistribution license is not specified.

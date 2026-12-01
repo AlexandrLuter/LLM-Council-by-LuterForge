@@ -1,0 +1,122 @@
+.stage2 h4 {
+  margin: 22px 0 7px;
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.stage2 h4:first-of-type {
+  margin-top: 0;
+}
+
+.stage-description {
+  max-width: 72ch;
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.stage2 .tab-content {
+  margin-bottom: 22px;
+}
+
+.ranking-model {
+  margin-bottom: 14px;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.ranking-content {
+  color: var(--text);
+}
+
+.parsed-ranking {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: var(--radius-control);
+  background: var(--surface-muted);
+}
+
+.parsed-ranking strong {
+  color: var(--accent);
+  font-size: 0.77rem;
+}
+
+.parsed-ranking ol {
+  margin: 9px 0 0;
+  padding-left: 1.35rem;
+  color: var(--text);
+}
+
+.parsed-ranking li {
+  margin: 5px 0;
+  font-size: 0.75rem;
+}
+
+.aggregate-rankings {
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--border));
+  border-radius: var(--radius-panel);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+}
+
+.aggregate-rankings h4 {
+  margin: 0 0 7px;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.aggregate-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.aggregate-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 5px 10px;
+  align-items: center;
+  padding: 11px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 18%, var(--border));
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+}
+
+.rank-position {
+  grid-row: span 2;
+  min-width: 32px;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 760;
+}
+
+.rank-model {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 0.76rem;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rank-score {
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rank-count {
+  grid-column: 2 / -1;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+}
+
+@media (max-width: 560px) {
+  .aggregate-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,122 @@
+.stage {
+  margin: 18px 0 28px;
+  padding: clamp(16px, 2.5vw, 24px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.stage-title {
+  margin: 0 0 16px;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 720;
+  letter-spacing: -0.015em;
+}
+
+.stage-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stage-heading .stage-title {
+  margin-bottom: 0;
+}
+
+.stage-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 5px 14px;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding: 4px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface-muted);
+}
+
+.tab {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--text-secondary);
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 620;
+  transition: color 170ms ease, background-color 170ms ease, border-color 170ms ease, transform 170ms var(--ease-out), box-shadow 170ms ease;
+}
+
+.tab:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface-raised) 70%, transparent);
+}
+
+.tab.active {
+  border-color: var(--border);
+  color: var(--accent);
+  background: var(--surface-raised);
+  box-shadow: 0 2px 7px rgba(35, 52, 82, 0.09);
+}
+
+.tab:active {
+  transform: scale(0.97);
+}
+
+.tab-content {
+  padding: clamp(15px, 2.5vw, 22px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+  animation: tab-content-in 260ms var(--ease-out) both;
+}
+
+@keyframes tab-content-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.model-name,
+.ranking-model,
+.chairman-label,
+.rank-model,
+.rank-score,
+.parsed-ranking li {
+  font-family: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+}
+
+.model-name {
+  margin-bottom: 14px;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.response-text {
+  color: var(--text);
+}
+
+@media (max-width: 720px) {
+  .stage {
+    padding: 14px;
+  }
+
+  .tab-content {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="369" viewBox="0 0 1040 369" role="img" aria-labelledby="name">
+<title id="name">LLM Council</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b1127"/><stop offset="1" stop-color="#120c1d"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#684590" stop-opacity=".73"/><stop offset="1" stop-color="#301d48" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#9777d1"/><stop offset=".5" stop-color="#594083"/><stop offset="1" stop-color="#302443"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0c8ff"/><stop offset=".55" stop-color="#7960af"/><stop offset="1" stop-color="#453558"/></linearGradient>
+ <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5ec"/><stop offset="1" stop-color="#dbc5ee"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a880e4" opacity=".14"/></pattern>
+ <clipPath id="frame"><rect width="1040" height="369" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1040" height="369" fill="url(#bg)"/>
+<ellipse cx="772" cy="166" rx="347" ry="223" fill="url(#light)"/>
+<path d="M478 0h562v369H417z" fill="url(#grid)" opacity=".58"/>
+<path d="M52 56h49" stroke="#ffbf9d" stroke-width="3"/>
+<text x="54" y="188" fill="#fbf4ff" font-family="Segoe UI,Arial,sans-serif" font-size="68" letter-spacing="-2.7" font-weight="730">LLM Council</text>
+<path d="M55 228h285" fill="none" stroke="#5b426f"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M481 185h42l38-70h22m-60 70 38 70h22M680 112h32l57 72m-89 72h32l57-72" stroke="#2b193e" stroke-width="9"/>
+ <path d="M481 185h42l38-70h22m-60 70 38 70h22M680 112h32l57 72m-89 72h32l57-72" stroke="#ac8bdf" stroke-width="1.7"/>
+ <path d="M794 184h53" stroke="#ffc19e" stroke-width="2.7"/>
+ <path d="m832 176 12 8-12 8" stroke="#ffc19e" stroke-width="2.7"/>
+</g>
+<circle cx="522" cy="185" r="5" fill="#dcc6ff"/>
+<!-- Input bubble -->
+<path d="M442 157h48a15 15 0 0 1 15 15v20a15 15 0 0 1-15 15h-27l-14 11v-11h-7a15 15 0 0 1-15-15v-20a15 15 0 0 1 15-15z" fill="#221333" stroke="#d3baff" stroke-width="1.4"/>
+<text x="466" y="194" text-anchor="middle" fill="#dfccff" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="660">?</text>
+<g transform="translate(578 65)">
+ <path d="M8 5h91l19 20v69a9 9 0 0 1-9 9H8z" fill="#160d24" opacity=".92"/>
+ <path d="M8 0h87l21 22v71a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V6a6 6 0 0 1 6-6z" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+ <path d="M95 1v21h20" fill="#b398ed" stroke="url(#edge)"/>
+ <text x="17" y="30" fill="#fff5ff" font-family="Segoe UI, sans-serif" font-size="21" font-weight="680">A</text>
+ <path d="M18 45h63m-63 13h78m-78 13h55m-55 13h39" stroke="#e9d8fc" stroke-width="3.1" opacity=".69" stroke-linecap="round"/>
+ </g><g transform="translate(578 210)">
+ <path d="M8 5h91l19 20v69a9 9 0 0 1-9 9H8z" fill="#160d24" opacity=".92"/>
+ <path d="M8 0h87l21 22v71a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V6a6 6 0 0 1 6-6z" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+ <path d="M95 1v21h20" fill="#b398ed" stroke="url(#edge)"/>
+ <text x="17" y="30" fill="#fff5ff" font-family="Segoe UI, sans-serif" font-size="21" font-weight="680">B</text>
+ <path d="M18 45h77m-77 13h51m-51 13h71m-71 13h46" stroke="#e9d8fc" stroke-width="3.1" opacity=".69" stroke-linecap="round"/>
+ </g>
+<!-- Review lens -->
+<circle cx="775" cy="185" r="35" fill="#160d21" stroke="#53346b" stroke-width="5"/>
+<circle cx="773" cy="182" r="30" fill="#392754" stroke="#e7cdff" stroke-width="1.8"/>
+<path d="M755 183h36m-12-10 12 10-12 10m-12-10-12 10 12 10" fill="none" stroke="#ffc19e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Synthesis -->
+<path d="M856 115h102l27 27v111a10 10 0 0 1-10 10H856z" fill="#20112d"/>
+<path d="M851 106h101l25 25v114a9 9 0 0 1-9 9H850a9 9 0 0 1-9-9V115a9 9 0 0 1 10-9z" fill="url(#paper)" stroke="#fff2fe" stroke-width="1.8"/>
+<path d="M952 107v25h24" fill="#d2abd9" stroke="#fff0ff" stroke-width="1.2"/>
+<path d="M858 141h49m-49 14h79m-79 14h62m-62 51h77m-77 14h49" fill="none" stroke="#725585" stroke-linecap="round" stroke-width="3"/>
+<rect x="852" y="183" width="112" height="26" rx="5" fill="#ffb78d"/>
+<path d="m860 196 4 4 6-9m7 5h74" fill="none" stroke="#48254e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+<path d="M0 368h1040" stroke="#63497a"/>
+</g></svg>

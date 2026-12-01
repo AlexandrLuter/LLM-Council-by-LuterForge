@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" role="img" aria-labelledby="title">
+<title id="title">Какой велосипед выбрать?</title>
+<defs><linearGradient id="tile" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#51356e"/><stop offset="1" stop-color="#2f2045"/></linearGradient></defs>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7edff">
+ <rect width="720" height="510" fill="#20132e"/>
+ <path d="M28 104h664" stroke="#55376c"/>
+ <text x="34" y="49" font-weight="690" font-size="33">Какой велосипед выбрать?</text>
+ <text x="35" y="85" fill="#dfcaf6" font-size="29">Б/у 240 $ · Новый 340 $</text>
+ <g id="drafts">
+  <path d="M360 104v18m0 0H190v17m170-17h170v17" fill="none" stroke="#aa8ccd" stroke-width="2.2"/>
+  <rect x="30" y="137" width="318" height="93" rx="13" fill="url(#tile)" stroke="#a586c6"/>
+  <rect x="372" y="137" width="318" height="93" rx="13" fill="url(#tile)" stroke="#a586c6"/>
+  <text x="49" y="175" font-size="29" font-weight="680">У б/у остаётся 110 $</text><text x="49" y="207" font-size="24" fill="#e1ccfa">на возможный ремонт</text>
+  <text x="391" y="175" font-size="29" font-weight="680">Новый стоит 340 $</text><text x="391" y="207" font-size="24" fill="#e1ccfa">и готов к поездкам</text>
+ </g>
+ <g id="review">
+  <path d="M190 230v17h340v-17m-170 17v16" fill="none" stroke="#aa8ccd" stroke-width="2.2"/>
+  <circle cx="360" cy="246.8" r="4" fill="#f7d8ff"/>
+  <rect x="30" y="263" width="660" height="89" rx="13" fill="#312043" stroke="#a586c6"/>
+  <text x="50" y="298" font-size="26" fill="#e1ccfa">Взаимная оценка</text>
+  <text x="50" y="333" font-size="30" font-weight="690">При ремонте за 100 $ цены равны.</text>
+ </g>
+ <g id="result">
+  <path fill="none" stroke="#ffd0ad" stroke-width="2" d="M360 352v20m-7-7 7 7 7-7"/>
+  <rect x="30" y="374" width="660" height="105" rx="13" fill="#ffc59f"/>
+  <text x="51" y="417" fill="#351e37" font-size="35" font-weight="720">Б/у при ремонте дешевле 100 $</text>
+  <text x="51" y="454" fill="#442744" font-size="28">От 100 $ берите новый.</text>
+ </g>
+</g></svg>
