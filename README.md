@@ -86,9 +86,13 @@ Save “The report is delivered quickly” in a TXT file and attach it to the fi
 
 Ask the council to compare options under 70 dollars for evening calls with a warm lamp to one side. Specify 1080p and a monitor clip. Ask it to weigh low-light clarity against mount stability. Use the shortlist to check sample footage in reviews, the mounting specs, and the current price before ordering.
 
-### Move from retail to data analytics
+### Change careers and build a roadmap
 
-Tell the council you have 12 weeks and six hours per week. Ask it to compare starting with spreadsheets and SQL with starting in Python. Use the synthesis to plan the first three weeks, pick a portfolio project using public data, and check which skills recur in local entry-level job listings.
+Try the work before spending months training for a role you might not enjoy.
+
+> I work in support and can spend eight hours a week for six months. I'm choosing between data analytics and software testing. What does a typical day look like in each role? Give me one small trial task for each, then outline six months with checkpoints and specific steps for the first two weeks. I'll attach a few real job listings. Use them to check my expectations.
+
+Compare the council's arguments, check disputed assumptions against the job listings, and use the trial tasks to decide which path is worth pursuing.
 
 ## 🛠️ Configuration and help
 
