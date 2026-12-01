@@ -6,7 +6,7 @@ The web app provides a **Skip to conversation** link, labeled controls and a key
 
 The primary council scenario was checked with scripted model responses in English and Russian. Switching **Interface language** also sets the page language for assistive technology. Screen-reader announcements, keyboard-only operation of a complete council and whole-page reflow at 200% zoom remain unverified.
 
-Report accessibility barriers to the maintainer through the channel where you received the source. Include your OS, browser, assistive technology and the steps that reproduce the issue.
+Report accessibility barriers in [GitHub Issues](https://github.com/AlexandrLuter/llm-council/issues/new). Include your OS, browser, assistive technology and the steps that reproduce the issue.
 
 ## Доступность
 
@@ -14,4 +14,4 @@ Report accessibility barriers to the maintainer through the channel where you re
 
 Основной сценарий совета проверен с тестовыми ответами моделей на английском и русском. Параметр **Язык интерфейса** также задаёт язык страницы для вспомогательных технологий. Озвучивание экранной читалкой, прохождение всего сценария с клавиатуры и компоновка всей страницы при масштабе 200% ещё требуют проверки.
 
-Сообщите о проблеме сопровождающему через канал, по которому вы получили исходники. Укажите ОС, браузер, вспомогательную технологию и шаги, на которых возникла проблема.
+Сообщите о проблеме через [GitHub Issues](https://github.com/AlexandrLuter/llm-council/issues/new). Укажите ОС, браузер, вспомогательную технологию и шаги, на которых возникла проблема.

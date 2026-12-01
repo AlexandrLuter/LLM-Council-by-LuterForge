@@ -4,7 +4,7 @@
 
 Ask one question when you want a second opinion. The council collects independent answers, asks the models to review them without author names, and gives the drafts and reviews to a chairman model. Open those same drafts and reviews to see which assumptions matter to the final answer.
 
-Start with a copy of the source and an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
+Sign in to GitHub with an account that has access to [the LLM Council repository](https://github.com/AlexandrLuter/llm-council) to get the source. You will also need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
 
 ![A question branches into two drafts, which converge at peer review and lead to a final answer with a marked finding](assets/readme/council-hero.svg)
 
@@ -24,9 +24,11 @@ Start with a copy of the source and an OpenRouter or Google Gemini API key. Coun
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.js](https://nodejs.org/en/download) 20.19+ on the 20.x line or 22.12+. The project pins Python 3.10 for uv. The steps were verified on Windows 11. Get a key from [OpenRouter](https://openrouter.ai/keys) or [Google AI Studio](https://aistudio.google.com/apikey). Both key pages require sign-in.
 
-1. Open a terminal in the source folder and install the locked dependencies.
+1. Install Git, then clone the repository. If you already have the source, open that folder in a terminal and start with `uv sync --locked`.
 
    ```sh
+   git clone https://github.com/AlexandrLuter/llm-council.git
+   cd llm-council
    uv sync --locked
    npm --prefix frontend ci
    ```
