@@ -19,8 +19,7 @@
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
  <path d="M481 185h42l38-70h22m-60 70 38 70h22M680 112h32l57 72m-89 72h32l57-72" stroke="#2b193e" stroke-width="9"/>
  <path d="M481 185h42l38-70h22m-60 70 38 70h22M680 112h32l57 72m-89 72h32l57-72" stroke="#ac8bdf" stroke-width="1.7"/>
- <path d="M794 184h53" stroke="#ffc19e" stroke-width="2.7"/>
- <path d="m832 176 12 8-12 8" stroke="#ffc19e" stroke-width="2.7"/>
+ <path d="M811 185H835m-8-7 8 7-8 7" stroke="#ffc19e" stroke-width="2.7"/>
 </g>
 <circle cx="522" cy="185" r="5" fill="#dcc6ff"/>
 <!-- Input bubble -->
@@ -42,7 +41,7 @@
 <!-- Review lens -->
 <circle cx="775" cy="185" r="35" fill="#160d21" stroke="#53346b" stroke-width="5"/>
 <circle cx="773" cy="182" r="30" fill="#392754" stroke="#e7cdff" stroke-width="1.8"/>
-<path d="M755 183h36m-12-10 12 10-12 10m-12-10-12 10 12 10" fill="none" stroke="#ffc19e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M755 172H791m-8-6 8 6-8 6M791 192H755m8-6-8 6 8 6" fill="none" stroke="#ffc19e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
 <!-- Synthesis -->
 <path d="M856 115h102l27 27v111a10 10 0 0 1-10 10H856z" fill="#20112d"/>
 <path d="M851 106h101l25 25v114a9 9 0 0 1-9 9H850a9 9 0 0 1-9-9V115a9 9 0 0 1 10-9z" fill="url(#paper)" stroke="#fff2fe" stroke-width="1.8"/>

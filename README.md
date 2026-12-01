@@ -4,7 +4,7 @@
 
 Ask one question when you want a second opinion. The council collects independent answers, asks the models to review them without author names, and gives the drafts and reviews to a chairman model. Open those same drafts and reviews to see which assumptions matter to the final answer.
 
-Sign in to GitHub with an account that has access to [the LLM Council repository](https://github.com/AlexandrLuter/llm-council) to get the source. You will also need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
+Sign in to GitHub with an account that has access to [the LLM Council by LuterForge repository](https://github.com/AlexandrLuter/LLM-Council-by-LuterForge) to get the source. You will also need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
 
 ![A question branches into two drafts, which converge at peer review and lead to a final answer with a marked finding](assets/readme/council-hero.svg)
 
@@ -27,8 +27,8 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.
 1. Install Git, then clone the repository. If you already have the source, open that folder in a terminal and start with `uv sync --locked`.
 
    ```sh
-   git clone https://github.com/AlexandrLuter/llm-council.git
-   cd llm-council
+   git clone https://github.com/AlexandrLuter/LLM-Council-by-LuterForge.git
+   cd LLM-Council-by-LuterForge
    uv sync --locked
    npm --prefix frontend ci
    ```
@@ -82,6 +82,14 @@ Open **Inspect model responses and peer review** and switch between the two draf
 
 Save “The report is delivered quickly” in a TXT file and attach it to the first message. Ask which parts of the requirement a tester cannot verify. Compare what the answers say about the deadline, delivery channel and recipient. With chairman follow-ups enabled, ask it to turn those gaps into a test the team can agree on.
 
+### Choose a webcam for video calls
+
+Ask the council to compare options under 70 dollars for evening calls with a warm lamp to one side. Specify 1080p and a monitor clip. Ask it to weigh low-light clarity against mount stability. Use the shortlist to check sample footage in reviews, the mounting specs, and the current price before ordering.
+
+### Move from retail to data analytics
+
+Tell the council you have 12 weeks and six hours per week. Ask it to compare starting with spreadsheets and SQL with starting in Python. Use the synthesis to plan the first three weeks, pick a portfolio project using public data, and check which skills recur in local entry-level job listings.
+
 ## 🛠️ Configuration and help
 
 <details>
@@ -97,6 +105,6 @@ If the app cannot reach the backend or a model does not respond, see [troublesho
 
 [Accessibility](ACCESSIBILITY.md)
 
-## Credits and licensing
+## Credits
 
-Based on [LLM Council by Andrej Karpathy](https://github.com/karpathy/llm-council). The original repository and this edition have no license file. The maintainer reports that the original author granted permission to upload the derivative within an agreed scope. A general redistribution license is not specified.
+Based on [LLM Council by Andrej Karpathy](https://github.com/karpathy/llm-council).
