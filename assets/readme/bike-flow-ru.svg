@@ -1,29 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" role="img" aria-labelledby="title">
-<title id="title">Какой велосипед выбрать?</title>
-<defs><linearGradient id="tile" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#51356e"/><stop offset="1" stop-color="#2f2045"/></linearGradient></defs>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#f7edff">
- <rect width="720" height="510" fill="#20132e"/>
- <path d="M28 104h664" stroke="#55376c"/>
- <text x="34" y="49" font-weight="690" font-size="33">Какой велосипед выбрать?</text>
- <text x="35" y="85" fill="#dfcaf6" font-size="29">Б/у 240 $ · Новый 340 $</text>
- <g id="drafts">
-  <path d="M360 104v18m0 0H190v17m170-17h170v17" fill="none" stroke="#aa8ccd" stroke-width="2.2"/>
-  <rect x="30" y="137" width="318" height="93" rx="13" fill="url(#tile)" stroke="#a586c6"/>
-  <rect x="372" y="137" width="318" height="93" rx="13" fill="url(#tile)" stroke="#a586c6"/>
-  <text x="49" y="175" font-size="29" font-weight="680">У б/у остаётся 110 $</text><text x="49" y="207" font-size="24" fill="#e1ccfa">на возможный ремонт</text>
-  <text x="391" y="175" font-size="29" font-weight="680">Новый стоит 340 $</text><text x="391" y="207" font-size="24" fill="#e1ccfa">и готов к поездкам</text>
- </g>
- <g id="review">
-  <path d="M190 230v17h340v-17m-170 17v16" fill="none" stroke="#aa8ccd" stroke-width="2.2"/>
-  <circle cx="360" cy="246.8" r="4" fill="#f7d8ff"/>
-  <rect x="30" y="263" width="660" height="89" rx="13" fill="#312043" stroke="#a586c6"/>
-  <text x="50" y="298" font-size="26" fill="#e1ccfa">Взаимная оценка</text>
-  <text x="50" y="333" font-size="30" font-weight="690">При ремонте за 100 $ цены равны.</text>
- </g>
- <g id="result">
-  <path fill="none" stroke="#ffd0ad" stroke-width="2" d="M360 352v20m-7-7 7 7 7-7"/>
-  <rect x="30" y="374" width="660" height="105" rx="13" fill="#ffc59f"/>
-  <text x="51" y="417" fill="#351e37" font-size="35" font-weight="720">Б/у при ремонте дешевле 100 $</text>
-  <text x="51" y="454" fill="#442744" font-size="28">От 100 $ берите новый.</text>
- </g>
-</g></svg>
+  <title id="title">Когда меняется выбор велосипеда?</title>
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#4a345f"/><stop offset="1" stop-color="#322442"/></linearGradient>
+    <linearGradient id="peach" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffdab6"/><stop offset="1" stop-color="#f6ad88"/></linearGradient>
+  </defs>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#faf2ff">
+    <rect width="720" height="510" rx="21" fill="#241730"/>
+    <rect x="1" y="1" width="718" height="508" rx="20" fill="none" stroke="#584369" stroke-width="2"/>
+    <path d="M32 24h48" stroke="#f8ba94" stroke-width="3" stroke-linecap="round"/>
+    <text x="32" y="66" font-size="35" font-weight="700">Когда меняется выбор велосипеда?</text>
+    <text x="33" y="105" font-size="29" fill="#ebd6fa">Б/у 240 $  ·  Новый 340 $  ·  Бюджет 350 $</text>
+    <g id="drafts">
+      <g fill="url(#glass)" stroke="#9678ad" stroke-width="2">
+        <rect x="32" y="129" width="310" height="119" rx="14"/>
+        <rect x="378" y="129" width="310" height="119" rx="14"/>
+      </g>
+      <g font-size="26" fill="#ebd6fa">
+        <text x="50" y="161">Запас на ремонт</text><text x="396" y="161">Готов к поездке</text>
+        <text x="50" y="230">после покупки б/у</text><text x="396" y="230">цена нового</text>
+      </g>
+      <g font-size="43" font-weight="700">
+        <text x="50" y="204">110 $</text><text x="396" y="204">340 $</text>
+      </g>
+    </g>
+    <g id="review">
+      <path d="M187 248v13h346v-13 M360 261v13" fill="none" stroke="#c39bda" stroke-width="3"/>
+      <circle cx="360" cy="261" r="4" fill="#f3d9ff"/>
+      <rect x="32" y="274" width="656" height="85" rx="14" fill="#372647" stroke="#a786be" stroke-width="2"/>
+      <text x="50" y="305" font-size="25" font-weight="600" fill="#ead1f9">ВЗАИМНАЯ ОЦЕНКА  ·  ЦЕНЫ РАВНЫ</text>
+      <text x="50" y="341" font-size="32" font-weight="700">240 $ + 100 $ = 340 $</text>
+    </g>
+    <g id="result">
+      <path d="M360 359v18m-6-6 6 6 6-6" fill="none" stroke="#ffca9f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="32" y="381" width="656" height="107" rx="14" fill="url(#peach)"/>
+      <g fill="#40243a">
+        <text x="50" y="407" font-size="24" font-weight="650">ИТОГ  ·  ЕСЛИ ОБА ПОДХОДЯТ ДЛЯ МАРШРУТА</text>
+        <text x="50" y="445" font-size="31" font-weight="750">Берите б/у при ремонте дешевле 100 $.</text>
+        <text x="50" y="476" font-size="26">От 100 $ выбирайте новый.</text>
+      </g>
+    </g>
+  </g>
+</svg>

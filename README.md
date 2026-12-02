@@ -1,8 +1,8 @@
 **English** · [Русский](README.ru.md)
 
-# LLM Council · Compare AI answers and see what changes the conclusion
+# LLM Council by LuterForge · Compare AI answers and see what changes the conclusion
 
-Ask one question when you want a second opinion. The council collects independent answers, asks the models to review them without author names, and gives the drafts and reviews to a chairman model. Open those same drafts and reviews to see which assumptions matter to the final answer.
+When you want a second opinion, ask LLM Council by LuterForge one question. It collects independent answers, asks the models to review them without seeing who wrote each one, and passes the drafts and reviews to a chairman model. Open the drafts and reviews to see which assumptions shaped the final answer.
 
 Sign in to GitHub with an account that has access to [the LLM Council by LuterForge repository](https://github.com/AlexandrLuter/LLM-Council-by-LuterForge) to get the source. You will also need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
 
@@ -10,11 +10,13 @@ Sign in to GitHub with an account that has access to [the LLM Council by LuterFo
 
 **Demo with scripted model responses.** A commuter is choosing between a $240 used bike and a $340 new one. One draft leaves $110 in the budget for repairs, but the review finds that $100 in repairs already makes the prices equal. If both bikes suit the route, the chairman recommends used for repairs under $100 and new otherwise.
 
-![Dark English interface showing two draft tabs, a peer review and the final $100 repair threshold](assets/readme/bike-demo-en.gif)
+![English recording showing a bike question, both drafts and the 100-dollar repair threshold, followed by council setup and chat search](assets/readme/bike-demo-en.gif)
+
+After comparing the drafts and checking the final answer, the demo adds a second copy of one model, turns on web access for that model, and reopens the saved answer through chat search.
 
 [Still image of the final answer](assets/readme/bike-demo-en.png)
 
-![Two bike recommendations converge in a peer review that identifies the $100 break-even point](assets/readme/bike-flow-en.gif)
+![The peer review distinguishes the 110 dollars available for repairs from the 100-dollar repair cost that makes the bike prices equal](assets/readme/bike-flow-en.gif)
 
 [Static workflow](assets/readme/bike-flow-en.svg)
 
@@ -112,3 +114,5 @@ If the app cannot reach the backend or a model does not respond, see [troublesho
 ## Credits
 
 Based on [LLM Council by Andrej Karpathy](https://github.com/karpathy/llm-council).
+
+Alexandr Luter develops the LuterForge version.
