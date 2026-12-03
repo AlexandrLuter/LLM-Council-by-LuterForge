@@ -4,7 +4,7 @@
 
 When you want a second opinion and a reasoned assessment, ask LLM Council by LuterForge. The council collects independent answers from several models, asks the models to review the answers without author names, and passes all drafts and reviews to a chairman model. You can open the drafts and reviews to see which assumptions shaped the final answer.
 
-To clone the source, sign in with a GitHub account that has access to [this repository](https://github.com/AlexandrLuter/LLM-Council-by-LuterForge). To run the app, you need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat.
+To run the app, you need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat.
 
 Follow the [quick start](#quick-start) to run a council on your computer.
 
