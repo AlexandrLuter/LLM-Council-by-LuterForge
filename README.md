@@ -38,7 +38,9 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.
    ```
 
 2. Copy [`.env.example`](.env.example) to `.env` in the same folder and set `OPENROUTER_API_KEY` or `GEMINI_API_KEY`. To mix providers, set both.
-3. Start the backend and frontend in two terminals from the project root. Keep both terminals open.
+3. **Start on Windows.** After completing steps 1 and 2, double-click [`Start LLM Council.cmd`](Start%20LLM%20Council.cmd) in File Explorer. It starts the backend and frontend and opens the app in your browser. Keep the launcher window open while you use the app.
+
+   To start manually, run these commands from the project folder in two separate terminals and leave both open.
 
    ```sh
    uv run --locked python -m backend.main
@@ -48,7 +50,7 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.
    npm --prefix frontend run dev
    ```
 
-4. Open [http://127.0.0.1:5173/](http://127.0.0.1:5173/). Select **New conversation**, open **Council setup**, choose two available members and a chairman, and try the [commuter bike question](#compare-two-commuter-bikes). Read the synthesis, then open **Inspect model responses and peer review**.
+4. If the browser didn’t open automatically, go to [http://127.0.0.1:5173/](http://127.0.0.1:5173/). Select **New conversation**, open **Council setup**, choose two available members and a chairman, and try the [commuter bike question](#compare-two-commuter-bikes). Read the synthesis, then open **Inspect model responses and peer review**.
 
 ## ✨ Features
 
