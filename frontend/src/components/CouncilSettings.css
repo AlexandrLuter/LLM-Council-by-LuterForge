@@ -286,14 +286,26 @@
   text-align: center;
 }
 
-.participant-count button { width: 28px; cursor: pointer; font-size: 1rem; }
+.participant-count button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.participant-count button .ui-icon {
+  width: 18px;
+  height: 18px;
+}
+
 .participant-count button,
 .participant-count input { transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out); }
 .participant-count button:hover:not(:disabled) { border-color: var(--accent); }
 .participant-count button:active:not(:disabled) { background-color: var(--accent-soft); }
 .participant-count input:focus { border-color: var(--accent); }
 .participant-count button:disabled { opacity: 0.4; cursor: default; }
-.participant-count input { width: 52px; appearance: textfield; }
+.participant-count input { width: 52px; padding: 0; appearance: textfield; }
 .participant-count input::-webkit-inner-spin-button,
 .participant-count input::-webkit-outer-spin-button { appearance: none; margin: 0; }
 

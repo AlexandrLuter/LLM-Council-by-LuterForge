@@ -2,9 +2,11 @@
 
 # LLM Council by LuterForge · Compare AI answers and see what changes the conclusion
 
-When you want a second opinion, ask LLM Council by LuterForge one question. It collects independent answers, asks the models to review them without seeing who wrote each one, and passes the drafts and reviews to a chairman model. Open the drafts and reviews to see which assumptions shaped the final answer.
+When you want a second opinion and a reasoned assessment, ask LLM Council by LuterForge. The council collects independent answers from several models, asks the models to review the answers without author names, and passes all drafts and reviews to a chairman model. You can open the drafts and reviews to see which assumptions shaped the final answer.
 
-Sign in to GitHub with an account that has access to [the LLM Council by LuterForge repository](https://github.com/AlexandrLuter/LLM-Council-by-LuterForge) to get the source. You will also need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat. Follow the [quick start](#quick-start) to run a council on your computer.
+To clone the source, sign in with a GitHub account that has access to [this repository](https://github.com/AlexandrLuter/LLM-Council-by-LuterForge). To run the app, you need an OpenRouter or Google Gemini API key. Council requests go to the selected providers and may incur charges. With an OpenRouter key, the first question also goes to OpenRouter to name the chat.
+
+Follow the [quick start](#quick-start) to run a council on your computer.
 
 ![A question branches into two drafts, which converge at peer review and lead to a final answer with a marked finding](assets/readme/council-hero.svg)
 
@@ -12,7 +14,7 @@ Sign in to GitHub with an account that has access to [the LLM Council by LuterFo
 
 ![English recording showing a bike question, both drafts and the 100-dollar repair threshold, followed by council setup and chat search](assets/readme/bike-demo-en.gif)
 
-After comparing the drafts and checking the final answer, the demo adds a second copy of one model, turns on web access for that model, and reopens the saved answer through chat search.
+Choose which models sit on the council, how many copies of each to run, and which models can search the web.
 
 [Still image of the final answer](assets/readme/bike-demo-en.png)
 
@@ -55,13 +57,13 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Node.
 - **Build a council for each question.** In **Council setup**, pick members and a chairman from OpenRouter and direct Gemini. Search by model name or ID. A mixed council needs both keys.
 - **Ask the same model twice.** Set **Copies** to **2** for one model to get two independent responses and reviews. Each is a separate provider request.
 - **Set web access model by model.** Use **Web** for individual members and **Allow web research for chairman** for the synthesis. Where the provider supplies citations, the response can show source links.
-- **See rates before sending.** OpenRouter entries show published input and output rates when available. Gemini entries link to the provider's prices. [Model settings and rates](docs/usage.md#models-and-reviews)
-- **Include a source file.** Attach or drop a PDF, supported image or UTF-8 text file into the first message. The composer tracks the character limit and warns about estimated model context. [Formats and limits](docs/usage.md#attachments-and-message-size)
+- **See rates before sending.** The interface shows available input and output token rates directly from the OpenRouter catalog. The Gemini catalog links to the provider’s pricing. [Model settings and rates](docs/usage.md#models-and-reviews)
+- **Include a source file.** Attach a PDF, a supported image or a UTF-8 text file to the first message. The composer tracks the character limit and warns about estimated model context. [Formats and limits](docs/usage.md#attachments-and-message-size)
 
 ### Inspect the result and manage runs
 
 - **Read the answers behind the synthesis.** Switch between the independent responses and inspect peer evaluations and the aggregate ranking when available. Chat history preserves the intermediate work and the synthesis.
-- **Read and reuse formatted output.** Lists, tables and code blocks render as Markdown across all three stages. **Copy** takes the source text of a response, raw review or final answer.
+- **Read and reuse formatted output.** The chat renders lists, tables and code blocks as Markdown across all three stages. **Copy** takes the source text of a response, raw review or final answer.
 - **Ask the chairman a follow-up.** Turn on **Continue with chairman after the council** in **Settings** to keep discussing the synthesis in that chat.
 - **Control slow requests.** Watch individual attempts, exclude a participant or select **Stop council**. A run can keep working while you switch chats and start a council in another chat. Restarting the backend interrupts active runs.
 - **Check reported usage.** The app shows tokens and available costs per stage and across the council. It flags missing cost data and excludes the separate title request. [Run controls and follow-ups](docs/usage.md#runs-and-follow-ups)
@@ -80,10 +82,6 @@ Select two models in **Council setup**, choose a chairman and leave web research
 
 Open **Inspect model responses and peer review** and switch between the two drafts. In the demo, one finds that a used bike leaves **$110** for repairs. The other favors a ready-to-ride bike for **$340**. The peer review points out that **$240 + $100 = $340**. If both bikes suit the same commute, the used bike is cheaper below **$100** in repairs. At **$100** it costs the same, and anything higher makes the new bike cheaper. Model answers vary. Check the calculation and ask for an actual repair estimate before deciding.
 
-### Turn a vague requirement into a test
-
-Save “The report is delivered quickly” in a TXT file and attach it to the first message. Ask which parts of the requirement a tester cannot verify. Compare what the answers say about the deadline, delivery channel and recipient. With chairman follow-ups enabled, ask it to turn those gaps into a test the team can agree on.
-
 ### Choose a webcam for video calls
 
 Ask the council to compare options under 70 dollars for evening calls with a warm lamp to one side. Specify 1080p and a monitor clip. Ask it to weigh low-light clarity against mount stability. Use the shortlist to check sample footage in reviews, the mounting specs, and the current price before ordering.
@@ -92,9 +90,9 @@ Ask the council to compare options under 70 dollars for evening calls with a war
 
 Try the work before spending months training for a role you might not enjoy.
 
-> I work in support and can spend eight hours a week for six months. I'm choosing between data analytics and software testing. What does a typical day look like in each role? Give me one small trial task for each, then outline six months with checkpoints and specific steps for the first two weeks. I'll attach a few real job listings. Use them to check my expectations.
+> I work in support and can spend eight hours a week for six months. I'm choosing between data analytics and software testing. What does a typical day look like in each role? Give me one small trial task for each role and a six-month learning roadmap with checkpoints and specific steps for the first two weeks.
 
-Compare the council's arguments, check disputed assumptions against the job listings, and use the trial tasks to decide which path is worth pursuing.
+Compare the council’s arguments and decide which path to explore further.
 
 ## 🛠️ Configuration and help
 
